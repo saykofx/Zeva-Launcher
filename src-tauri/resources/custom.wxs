@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Fragment>
+    <!-- Injects the license into the default Tauri Wix UI -->
+    <WixVariable Id="WixUILicenseRtf" Value="LICENSE.rtf" />
+    
+    <!-- These can also be set here if tauri.conf.json keys fail, but they should work there -->
+    <WixVariable Id="WixUIBannerBmp" Value="resources/banner.png" />
+    <WixVariable Id="WixUIDialogBmp" Value="resources/dialog.png" />
+  </Fragment>
+</Wix>
